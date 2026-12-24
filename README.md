@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi there, I'm Mohit! 👋
 
-<!--
-**Mohit-R-A/Mohit-R-A** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Electronics & Communication Engineering Student ⚡</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  <strong>Aspiring Semiconductor & Chip Design Engineer</strong>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Passionate about technology, programming and innovation.<br>
+  Exploring semiconductors, VLSI and AI hardware.
+</p>
+
+---
+
+### 💻 Languages & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,mysql,python,git,github,arduino,vscode," alt="Skills and Tools" />
+</p>
+
+### 🎯 Areas of Interest
+
+- VLSI & Semiconductor Technology
+- Digital Design & FPGA
+- Embedded Systems
+- AI Hardware & Computer Architecture
+
+### 🌱 Currently Learning
+
+- C/C++ and rust
+- Digital Electronics
+- Verilog HDL and VLSI Fundamentals
+- FPGA Development
+
+### 🚀 Career Goal
+
+Aspiring to contribute to the semiconductor and computing industry, with a long-term ambition to work with companies like **NVIDIA** and **AMD**.
+
+---
+
+<p align="center">
+  <i>"Learning, building and evolving — one step at a time."</i>
+</p>
+
+<p align="center">
+  Thanks for visiting my profile! ⭐
+</p>
