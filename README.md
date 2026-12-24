@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="Neon Semiconductor Engineer Profile Banner.png" width="100%" alt="Mohit - ECE Student & Aspiring Chip Design Engineer">
+</p>
+
 # Hi there, I'm Mohit! 👋
 
 <h3 align="center">Electronics & Communication Engineering Student ⚡</h3>
